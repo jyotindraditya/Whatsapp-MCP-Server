@@ -100,7 +100,7 @@ WhatsApp-MCP/
 Clone the repository:
 
 ```bash
-git clone (https://github.com/jyotindraditya/Whatsapp-MCP-Server)
+git clone https://github.com/jyotindraditya/Whatsapp-MCP-Server
 cd WhatsApp-MCP
 ```
 
